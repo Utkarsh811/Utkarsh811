@@ -1,39 +1,193 @@
-<h1 align="center">Hi 👋, I'm Utkarsh Rastogi</h1>
-<h3 align="center">A Cyber Security Enthusiast  from India</h3>
+# 👋 Hi, I'm Utkarsh Rastogi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=utkarsh811&label=Profile%20views&color=0e75b6&style=flat" alt="utkarsh811" /> </p>
+### Cloud • Platform • Infrastructure • Backend • System Design • AI Engineering
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=utkarsh811" alt="utkarsh811" /></a> </p>
-
-- 🌱 I’m currently learning **Cyber Security with skilled in DSA , Programming in C.C++ , JAVA , Python . I have descent knowledge in HTML,CSS Javascript ,React . API Creation ,API testing using postman , Backend development , Spring Springboot . **
-- Leaarning Bash Scripting , Python scripting , Nmap , Cryptography ,Network security , Application security , OWASP Top 10 Vulnerabilities
-
-- 💬 Ask me about **Python Intermediate, C++,Reactjs,Javascript,OOPS in Python, Computer Networks**
-
-- 📫 How to reach me **utkarsh.rastogi.10001011@gmail.com**
-- Resume -: https://drive.google.com/file/d/1jn4649pgx7DOmoT7wWuo3EumoileePU5/view?usp=sharing
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/falcon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="falcon" height="30" width="40" /></a>
-<a href="https://twitter.com/utkarsh32194300" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="utkarsh32194300" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/utkarsh-rastogi-0138761a9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="utkarsh-rastogi-0138761a9" height="30" width="40" /></a>
-<a href="https://medium.com/@utkarsh.rastogi.9149" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@utkarsh.rastogi.9149" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/geek2272000" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="geek2272000" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/utkarsh_rastogi1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="utkarsh_rastogi1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/star2trek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="star2trek" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/utkarshrastogi9149" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="utkarshrastogi9149" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Cloud+%26+Infrastructure+Architecture;Platform+Engineering+%7C+Kubernetes+%7C+Terraform;Backend+Engineering+%7C+Go+%7C+Rust;Distributed+Systems+%7C+System+Design;DevSecOps+%7C+Cloud+Security;Agentic+AI+%7C+Intelligent+Automation" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/YOUR-GITHUB-USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="YOUR-LINKEDIN-URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:YOUR-EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=utkarsh811&show_icons=true&locale=en&layout=compact" alt="utkarsh811" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=utkarsh811&show_icons=true&locale=en" alt="utkarsh811" /></p>
+## 🧑‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=utkarsh811&" alt="utkarsh811" /></p>
+I'm a Cloud DevOps Engineer passionate about engineering scalable, secure, automated and resilient technology platforms.
+
+My interests span across **Cloud Architecture, Infrastructure Engineering, Platform Engineering, Backend Development, Distributed Systems, System Design, DevSecOps, Application Integration and Agentic AI**.
+
+I enjoy working at the intersection of infrastructure and software engineering — from designing enterprise cloud foundations and automating infrastructure with Terraform to building cloud-native platforms, understanding distributed application architectures and exploring high-performance backend systems using Go and Rust.
+
+### My Engineering Philosophy
+
+- Build platforms, not just pipelines.
+- Design systems, not just deploy resources.
+- Automate infrastructure through reusable engineering patterns.
+- Secure applications and infrastructure throughout their lifecycle.
+- Design for scalability, resilience, observability and reliability.
+- Explore AI agents to make engineering workflows more intelligent.
+
+---
+
+## 🧠 Technical Skills & Engineering Stack
+
+### ☁️ Cloud Computing & Architecture
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,aws,gcp" />
+</p>
+
+`Microsoft Azure` `AWS` `GCP` `Cloud Architecture` `Multi-Cloud` `Hybrid Cloud` `IaaS` `PaaS` `SaaS` `Azure Landing Zones` `Microsoft CAF` `Well-Architected Framework` `Cloud Governance` `High Availability` `Disaster Recovery`
+
+### 🏗️ Infrastructure Engineering & IaC
+
+<p>
+  <img src="https://skillicons.dev/icons?i=terraform,ansible" />
+</p>
+
+`Terraform` `OpenTofu` `Bicep` `ARM Templates` `CloudFormation` `Terragrunt` `Ansible` `Crossplane` `Terraform Modules` `Remote State` `State Locking` `Import` `Drift Detection` `Policy as Code` `OPA` `Infrastructure Automation`
+
+### 🌐 Cloud Networking & Infrastructure Security
+
+`VNet` `VPC` `Subnets` `NSG` `Security Groups` `UDR` `Route Tables` `VNet Peering` `Private Endpoints` `Service Endpoints` `Private DNS Zones` `Azure Firewall` `Application Gateway` `Load Balancing` `VPN` `DNS Resolution` `Network Segmentation` `IAM` `RBAC` `Zero Trust`
+
+### ☸️ Containers & Platform Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" />
+</p>
+
+`Docker` `Kubernetes` `AKS` `EKS` `GKE` `Helm` `KEDA` `Argo CD` `Flux CD` `Crossplane` `Backstage` `Istio` `Cilium` `Internal Developer Platforms` `Golden Paths` `Self-Service Infrastructure` `Kubernetes Operators`
+
+### ⚙️ DevOps, CI/CD & GitOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,github,git,githubactions,jenkins,gitlab" />
+</p>
+
+`Azure DevOps` `GitHub Actions` `Jenkins` `GitLab CI/CD` `YAML Pipelines` `GitOps` `Argo CD` `Flux` `Build Automation` `Release Engineering` `Blue-Green Deployment` `Canary Releases` `Rolling Updates` `Artifact Management`
+
+### 💻 Programming & Backend Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,rust,python,bash,powershell,linux" />
+</p>
+
+`Golang` `Rust` `Python` `Bash` `PowerShell` `Linux` `REST APIs` `gRPC` `API Design` `Microservices` `Concurrency` `Asynchronous Programming` `Backend Architecture` `CLI Development` `Infrastructure Tooling`
+
+### 🧩 System Design & Distributed Systems
+
+`Distributed Systems` `Microservices Architecture` `Event-Driven Architecture` `Domain-Driven Design` `API Gateway` `Service Discovery` `Message Queues` `Event Streaming` `Kafka` `RabbitMQ` `Caching` `Redis` `SQL` `NoSQL` `Database Design` `Replication` `Consistency` `Fault Tolerance` `Circuit Breakers` `Scalability` `Load Balancing`
+
+### 🔐 DevSecOps & Cloud Security
+
+<p>
+  <img src="https://skillicons.dev/icons?i=github,gitlab,docker" />
+</p>
+
+`DevSecOps` `SAST` `SCA` `DAST` `IaC Scanning` `Container Scanning` `SBOM` `SLSA` `OWASP` `SonarQube` `Checkov` `Trivy` `tfsec` `Gitleaks` `TruffleHog` `OWASP ZAP` `Dependency-Check` `Secrets Management` `Supply Chain Security` `Vulnerability Management` `Policy Enforcement`
+
+### 📊 Observability, SRE & Reliability
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+</p>
+
+`OpenTelemetry` `Prometheus` `Grafana` `Azure Monitor` `Log Analytics` `Loki` `Tempo` `Jaeger` `ELK Stack` `Distributed Tracing` `Metrics` `Logging` `Alerting` `SLI` `SLO` `Error Budgets` `Incident Management` `RCA` `Chaos Engineering` `Disaster Recovery`
+
+### 🤖 GenAI, Agentic AI & Intelligent Engineering
+
+`Generative AI` `Agentic AI` `AI Agents` `Model Context Protocol (MCP)` `RAG` `LLM Integration` `LLMOps` `AIOps` `AI Automation` `Tool Calling` `Workflow Orchestration` `AI Infrastructure` `AI Security` `Intelligent Cloud Operations`
+
+---
+
+## 🚀 Projects & Engineering Work
+
+I focus on practical projects that demonstrate infrastructure automation, architecture, application delivery, platform engineering and cloud-native operations.
+
+### 1. Azure Enterprise Landing Zone & Infrastructure Platform
+
+**Technologies:** Azure | Terraform | Azure DevOps | CAF | Hub-and-Spoke | Azure Firewall
+
+- Designed modular Azure infrastructure following enterprise Landing Zone principles.
+- Implemented Management Groups, subscription governance and environment separation.
+- Developed reusable Terraform modules for VNets, Subnets, NSGs, Route Tables, VMs, Storage and Key Vault.
+- Designed hub-and-spoke networking with centralized security and controlled traffic routing.
+- Worked with Private Endpoints, Service Endpoints, Private DNS Zones and Azure Firewall.
+- Implemented remote state management, state locking and environment-specific configurations.
+
+### 2. Automated Terraform Infrastructure CI/CD Platform
+
+**Technologies:** Terraform | Azure DevOps | YAML | Python | Checkov | TFLint | Trivy
+
+- Built infrastructure delivery workflows using reusable Terraform modules and YAML pipelines.
+- Automated `init`, `validate`, `plan` and controlled `apply` stages.
+- Integrated infrastructure security scanning and code quality checks.
+- Implemented environment-specific variable configurations and approval gates.
+- Used Azure Blob Storage as a remote Terraform backend with state locking.
+- Designed controlled deployment workflows across development, QA, UAT and production.
+
+### 3. Terraform Infrastructure Drift Detection & Governance
+
+**Technologies:** Terraform | Azure | Azure DevOps | Python | IaC | Policy as Code
+
+- Explored automated detection of configuration drift between declared infrastructure and deployed Azure resources.
+- Used Terraform plan and state inspection to identify infrastructure changes.
+- Designed workflows for resource import, configuration reconciliation and controlled remediation.
+- Incorporated validation and security checks before infrastructure changes.
+- Focused on reducing configuration inconsistencies and improving infrastructure governance.
+
+### 4. Three-Tier Application CI/CD Architecture
+
+**Technologies:** Azure DevOps | Docker | Python | PostgreSQL | Linux | CI/CD
+
+- Worked on application delivery architecture covering frontend, backend and database components.
+- Designed CI/CD workflows for application build, validation, testing and deployment.
+- Explored backend deployment on virtual machines with PostgreSQL database connectivity.
+- Worked with environment configuration, application startup, connectivity troubleshooting and release validation.
+- Studied the integration of application monitoring and telemetry into deployment workflows.
+
+### 5. Distributed Application Observability & OpenTelemetry
+
+**Technologies:** OpenTelemetry | Azure Application Insights | Microservices | Distributed Tracing | KQL
+
+- Explored distributed tracing across microservices using OpenTelemetry instrumentation.
+- Worked with trace context propagation and service dependency visibility.
+- Examined telemetry export to Azure Application Insights.
+- Used traces, dependencies, exceptions and application maps to understand request flows.
+- Explored KQL-based investigation and observability-driven troubleshooting.
+
+### 6. Cloud-Native Container & Kubernetes Engineering
+
+**Technologies:** Docker | Kubernetes | AKS | Helm | KEDA | Linux | Nginx
+
+- Practiced container image management, container lifecycle operations and port mapping.
+- Explored Docker networking, volumes, image layers and container troubleshooting.
+- Worked with Nginx-based container deployment and application content configuration.
+- Focused on Kubernetes workload orchestration, Helm deployments and autoscaling concepts.
+- Exploring production-grade AKS architecture and platform automation.
+
+---
+
+## 🏛️ Architecture & System Design
+
+Areas I actively study, design and explore:
+
+| Domain | Engineering Concepts |
+|---|---|
+| Cloud Architecture | Landing Zones, Multi-Cloud, Hybrid Cloud |
+| Network Architecture | Hub-and-Spoke, Private Connectivity, DNS, Firewalls |
+| Application Architecture | Three-Tier, Microservices, API Gateway |
+| Distributed Systems | Messaging, Caching, Consistency, Replication |
+| Infrastructure Architecture | Terraform Modules, State, Drift, Policy |
+| Platform Architecture | IDP, Golden
