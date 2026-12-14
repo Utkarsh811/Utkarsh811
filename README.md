@@ -1,193 +1,384 @@
-# 👋 Hi, I'm Utkarsh Rastogi
+# 👋 Hey, I'm Utkarsh Rastogi
 
-### Cloud • Platform • Infrastructure • Backend • System Design • AI Engineering
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Engineering%20Beyond%20Infrastructure&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%7C%20Platform%20%7C%20Architecture%20%7C%20Systems&descAlignY=58&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Engineering%20Beyond%20Infrastructure\&fontSize=30\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Cloud%20%7C%20Platform%20%7C%20Architecture%20%7C%20Systems\&descAlignY=58\&descSize=15)" width="100%" />
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Cloud+%26+Infrastructure+Architecture;Platform+Engineering+%7C+Kubernetes+%7C+Terraform;Backend+Engineering+%7C+Go+%7C+Rust;Distributed+Systems+%7C+System+Design;DevSecOps+%7C+Cloud+Security;Agentic+AI+%7C+Intelligent+Automation" alt="Typing SVG" />
-</p>
+\<p align="center">
+&#x20; \<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=55&lines=Cloud+%26+Infrastructure+Architecture;Terraform+%7C+Azure+%7C+DevSecOps;Platform+Engineering+%26+Kubernetes;System+Design+%26+Distributed+Systems;Backend+Engineering+%7C+Go+%7C+Rust;Exploring+Agentic+AI+%26+Intelligent+Automation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=850\&height=55\&lines=Cloud+%26+Infrastructure+Architecture;Terraform+%7C+Azure+%7C+DevSecOps;Platform+Engineering+%26+Kubernetes;System+Design+%26+Distributed+Systems;Backend+Engineering+%7C+Go+%7C+Rust;Exploring+Agentic+AI+%26+Intelligent+Automation)" />
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <a href="https://github.com/YOUR-GITHUB-USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="YOUR-LINKEDIN-URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:YOUR-EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Utkarsh811](https://github.com/Utkarsh811)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Utkarsh811-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Utkarsh811-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/itsmeutkarsh/](https://www.linkedin.com/in/itsmeutkarsh/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:utkarshr.rastogii\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+&#x20; \</a>
+\</p>
 
----
-
-## 🧑‍💻 About Me
-
-I'm a Cloud DevOps Engineer passionate about engineering scalable, secure, automated and resilient technology platforms.
-
-My interests span across **Cloud Architecture, Infrastructure Engineering, Platform Engineering, Backend Development, Distributed Systems, System Design, DevSecOps, Application Integration and Agentic AI**.
-
-I enjoy working at the intersection of infrastructure and software engineering — from designing enterprise cloud foundations and automating infrastructure with Terraform to building cloud-native platforms, understanding distributed application architectures and exploring high-performance backend systems using Go and Rust.
-
-### My Engineering Philosophy
-
-- Build platforms, not just pipelines.
-- Design systems, not just deploy resources.
-- Automate infrastructure through reusable engineering patterns.
-- Secure applications and infrastructure throughout their lifecycle.
-- Design for scalability, resilience, observability and reliability.
-- Explore AI agents to make engineering workflows more intelligent.
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Utkarsh811&label=PROFILE%20VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Utkarsh811\&label=PROFILE%20VIEWS\&color=0e75b6\&style=flat)" />
+&#x20; \<img src="[https://img.shields.io/github/followers/Utkarsh811?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/Utkarsh811?label=Followers\&style=flat\&color=blue)" />
+&#x20; \<img src="[https://img.shields.io/github/stars/Utkarsh811?label=Total%20Stars&style=flat&color=yellow](https://img.shields.io/github/stars/Utkarsh811?label=Total%20Stars\&style=flat\&color=yellow)" />
+\</p>
 
 ---
 
-## 🧠 Technical Skills & Engineering Stack
+## 🧭 Navigation
 
-### ☁️ Cloud Computing & Architecture
+\<p align="center">
+&#x20; \<a href="#-who-am-i">About\</a> •
+&#x20; \<a href="#-engineering-toolbox">Tech Stack\</a> •
+&#x20; \<a href="#-featured-engineering-projects">Projects\</a> •
+&#x20; \<a href="#-architecture--system-design">System Design\</a> •
+&#x20; \<a href="#-github-dashboard">GitHub Stats\</a> •
+&#x20; \<a href="#-currently-exploring">Learning\</a> •
+&#x20; \<a href="#-lets-connect">Connect\</a>
+\</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,gcp" />
-</p>
+---
 
-`Microsoft Azure` `AWS` `GCP` `Cloud Architecture` `Multi-Cloud` `Hybrid Cloud` `IaaS` `PaaS` `SaaS` `Azure Landing Zones` `Microsoft CAF` `Well-Architected Framework` `Cloud Governance` `High Availability` `Disaster Recovery`
+## 🧑‍🚀 Who Am I?
 
-### 🏗️ Infrastructure Engineering & IaC
+I'm a Cloud DevOps Engineer interested in building **scalable infrastructure, secure cloud platforms, automated delivery systems and resilient distributed applications.**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=terraform,ansible" />
-</p>
+I enjoy solving engineering problems across multiple layers of the technology stack:
 
-`Terraform` `OpenTofu` `Bicep` `ARM Templates` `CloudFormation` `Terragrunt` `Ansible` `Crossplane` `Terraform Modules` `Remote State` `State Locking` `Import` `Drift Detection` `Policy as Code` `OPA` `Infrastructure Automation`
+- ☁️ **Cloud & Infrastructure:** Enterprise cloud foundations, Azure Landing Zones, networking, governance and Infrastructure as Code.
+- 🏗️ **Platform Engineering:** Reusable infrastructure modules, self-service platforms, Kubernetes and deployment automation.
+- ⚙️ **DevOps & DevSecOps:** CI/CD, GitOps, security automation, software supply-chain security and release engineering.
+- 🧩 **System Design:** Microservices, distributed systems, application architecture, scalability and fault tolerance.
+- 💻 **Backend Engineering:** Python, Linux, APIs and exploring Go and Rust.
+- 🤖 **AI Engineering:** Agentic AI, MCP, RAG and intelligent engineering automation.
 
-### 🌐 Cloud Networking & Infrastructure Security
+### My engineering mindset
 
-`VNet` `VPC` `Subnets` `NSG` `Security Groups` `UDR` `Route Tables` `VNet Peering` `Private Endpoints` `Service Endpoints` `Private DNS Zones` `Azure Firewall` `Application Gateway` `Load Balancing` `VPN` `DNS Resolution` `Network Segmentation` `IAM` `RBAC` `Zero Trust`
+> Don't just deploy infrastructure. Design the platform.
+>
+> Don't just automate a pipeline. Improve the engineering lifecycle.
+>
+> Don't just make systems work. Make them secure, observable and resilient.
+
+---
+
+## 🧰 Engineering Toolbox
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=azure,aws,gcp,terraform,docker,kubernetes,linux,python,git,github&perline=10](https://skillicons.dev/icons?i=azure,aws,gcp,terraform,docker,kubernetes,linux,python,git,github\&perline=10)" />
+\</p>
+
+### ☁️ Cloud & Infrastructure Architecture
+
+
+\
+
+
+`Azure Landing Zones` `Microsoft CAF` `Cloud Governance` `Management Groups` `Subscription Architecture` `Hub & Spoke` `IaaS` `PaaS` `Hybrid Cloud` `High Availability` `Disaster Recovery`
+
+### 🏗️ Infrastructure as Code & Automation
+
+\
+
+
+`Terraform` `OpenTofu` `Bicep` `ARM Templates` `CloudFormation` `Ansible` `Reusable Modules` `Remote State` `State Locking` `Drift Detection` `Infrastructure Automation` `Policy as Code`
+
+### 🌐 Cloud Networking & Security
+
+`VNets / VPCs` `Subnets` `NSGs` `Route Tables` `UDRs` `VNet Peering` `Private Endpoints` `Service Endpoints` `Private DNS Zones` `Azure Firewall` `Application Gateway` `Load Balancing` `VPN` `DNS Resolution` `Network Segmentation` `Entra ID` `IAM` `RBAC` `Zero Trust`
 
 ### ☸️ Containers & Platform Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,helm](https://skillicons.dev/icons?i=docker,kubernetes,helm)" />
+\</p>
 
-`Docker` `Kubernetes` `AKS` `EKS` `GKE` `Helm` `KEDA` `Argo CD` `Flux CD` `Crossplane` `Backstage` `Istio` `Cilium` `Internal Developer Platforms` `Golden Paths` `Self-Service Infrastructure` `Kubernetes Operators`
+`Docker` `Kubernetes` `AKS` `Helm` `KEDA` `Container Networking` `Workload Orchestration` `GitOps` `Argo CD` `Flux` `Crossplane` `Backstage` `Internal Developer Platforms` `Golden Paths`
 
-### ⚙️ DevOps, CI/CD & GitOps
+### ⚙️ DevOps, CI/CD & Release Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,github,git,githubactions,jenkins,gitlab" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=azure,github,git,githubactions,jenkins,gitlab](https://skillicons.dev/icons?i=azure,github,git,githubactions,jenkins,gitlab)" />
+\</p>
 
-`Azure DevOps` `GitHub Actions` `Jenkins` `GitLab CI/CD` `YAML Pipelines` `GitOps` `Argo CD` `Flux` `Build Automation` `Release Engineering` `Blue-Green Deployment` `Canary Releases` `Rolling Updates` `Artifact Management`
+`Azure DevOps` `YAML Pipelines` `GitHub Actions` `Jenkins` `GitLab CI/CD` `CI/CD Automation` `Build & Release` `Artifact Management` `Deployment Strategies` `Blue-Green` `Canary` `Rolling Updates` `GitOps`
 
-### 💻 Programming & Backend Engineering
+### 💻 Programming & Backend Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,rust,python,bash,powershell,linux" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,bash,powershell,linux,go,rust](https://skillicons.dev/icons?i=python,bash,powershell,linux,go,rust)" />
+\</p>
 
-`Golang` `Rust` `Python` `Bash` `PowerShell` `Linux` `REST APIs` `gRPC` `API Design` `Microservices` `Concurrency` `Asynchronous Programming` `Backend Architecture` `CLI Development` `Infrastructure Tooling`
+`Python` `Bash` `PowerShell` `Linux` `Go (Learning)` `Rust (Learning)` `REST APIs` `gRPC Concepts` `Microservices` `CLI Automation` `Backend Architecture`
 
-### 🧩 System Design & Distributed Systems
+### 🔐 DevSecOps & Software Supply Chain Security
 
-`Distributed Systems` `Microservices Architecture` `Event-Driven Architecture` `Domain-Driven Design` `API Gateway` `Service Discovery` `Message Queues` `Event Streaming` `Kafka` `RabbitMQ` `Caching` `Redis` `SQL` `NoSQL` `Database Design` `Replication` `Consistency` `Fault Tolerance` `Circuit Breakers` `Scalability` `Load Balancing`
+`SAST` `SCA` `DAST` `IaC Scanning` `Container Scanning` `SBOM` `OWASP` `SonarQube` `Checkov` `TFLint` `Trivy` `Gitleaks` `TruffleHog` `OWASP ZAP` `Dependency-Check` `Secrets Management` `Vulnerability Management`
 
-### 🔐 DevSecOps & Cloud Security
+### 📊 Observability & Site Reliability Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=github,gitlab,docker" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=prometheus,grafana](https://skillicons.dev/icons?i=prometheus,grafana)" />
+\</p>
 
-`DevSecOps` `SAST` `SCA` `DAST` `IaC Scanning` `Container Scanning` `SBOM` `SLSA` `OWASP` `SonarQube` `Checkov` `Trivy` `tfsec` `Gitleaks` `TruffleHog` `OWASP ZAP` `Dependency-Check` `Secrets Management` `Supply Chain Security` `Vulnerability Management` `Policy Enforcement`
+`OpenTelemetry` `Prometheus` `Grafana` `Azure Monitor` `Log Analytics` `Application Insights` `Loki` `Tempo` `Jaeger` `Distributed Tracing` `Metrics` `Logging` `Alerting` `SLI` `SLO` `Error Budgets` `RCA`
 
-### 📊 Observability, SRE & Reliability
+### 🤖 AI & Intelligent Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-</p>
-
-`OpenTelemetry` `Prometheus` `Grafana` `Azure Monitor` `Log Analytics` `Loki` `Tempo` `Jaeger` `ELK Stack` `Distributed Tracing` `Metrics` `Logging` `Alerting` `SLI` `SLO` `Error Budgets` `Incident Management` `RCA` `Chaos Engineering` `Disaster Recovery`
-
-### 🤖 GenAI, Agentic AI & Intelligent Engineering
-
-`Generative AI` `Agentic AI` `AI Agents` `Model Context Protocol (MCP)` `RAG` `LLM Integration` `LLMOps` `AIOps` `AI Automation` `Tool Calling` `Workflow Orchestration` `AI Infrastructure` `AI Security` `Intelligent Cloud Operations`
+`Generative AI` `Agentic AI` `AI Agents` `Model Context Protocol (MCP)` `RAG` `LLM Integration` `LLMOps Concepts` `AIOps` `Tool Calling` `Workflow Orchestration` `AI-assisted Automation`
 
 ---
 
-## 🚀 Projects & Engineering Work
+## 🚀 Featured Engineering Projects
 
-I focus on practical projects that demonstrate infrastructure automation, architecture, application delivery, platform engineering and cloud-native operations.
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&height=2\&section=header)" width="100%" />
+\</p>
 
-### 1. Azure Enterprise Landing Zone & Infrastructure Platform
+### 01 · Azure Enterprise Landing Zone & Infrastructure Platform
 
-**Technologies:** Azure | Terraform | Azure DevOps | CAF | Hub-and-Spoke | Azure Firewall
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Cloud-Azure-0078D4?style=flat-square&logo=microsoftazure](https://img.shields.io/badge/Cloud-Azure-0078D4?style=flat-square\&logo=microsoftazure)" />
+&#x20; \<img src="[https://img.shields.io/badge/IaC-Terraform-844FBA?style=flat-square&logo=terraform](https://img.shields.io/badge/IaC-Terraform-844FBA?style=flat-square\&logo=terraform)" />
+&#x20; \<img src="[https://img.shields.io/badge/Architecture-Hub--Spoke-2C5364?style=flat-square](https://img.shields.io/badge/Architecture-Hub--Spoke-2C5364?style=flat-square)" />
+\</p>
 
-- Designed modular Azure infrastructure following enterprise Landing Zone principles.
-- Implemented Management Groups, subscription governance and environment separation.
-- Developed reusable Terraform modules for VNets, Subnets, NSGs, Route Tables, VMs, Storage and Key Vault.
-- Designed hub-and-spoke networking with centralized security and controlled traffic routing.
-- Worked with Private Endpoints, Service Endpoints, Private DNS Zones and Azure Firewall.
-- Implemented remote state management, state locking and environment-specific configurations.
+**Engineering focus:** Enterprise cloud foundations, governance and secure network architecture.
 
-### 2. Automated Terraform Infrastructure CI/CD Platform
+- Modular Terraform infrastructure for VNets, subnets, NSGs, route tables, VMs, Storage and Key Vault.
+- Management Groups, subscription governance and environment separation.
+- Hub-and-spoke network architecture with centralized traffic control.
+- Private Endpoints, Service Endpoints and Private DNS Zones.
+- Azure Firewall, routing and secure connectivity patterns.
+- Terraform remote state and state locking.
 
-**Technologies:** Terraform | Azure DevOps | YAML | Python | Checkov | TFLint | Trivy
+\<details>
+\<summary>\<b>Explore the engineering concepts\</b>\</summary>
 
-- Built infrastructure delivery workflows using reusable Terraform modules and YAML pipelines.
-- Automated `init`, `validate`, `plan` and controlled `apply` stages.
-- Integrated infrastructure security scanning and code quality checks.
-- Implemented environment-specific variable configurations and approval gates.
-- Used Azure Blob Storage as a remote Terraform backend with state locking.
-- Designed controlled deployment workflows across development, QA, UAT and production.
+- Enterprise cloud governance and landing-zone structure.
+- Network segmentation and controlled workload connectivity.
+- Private PaaS access and DNS resolution.
+- Reusable infrastructure modules and environment-specific configuration.
+- Infrastructure security and operational consistency.
 
-### 3. Terraform Infrastructure Drift Detection & Governance
+\</details>
 
-**Technologies:** Terraform | Azure | Azure DevOps | Python | IaC | Policy as Code
+### 02 · Automated Terraform Infrastructure CI/CD Platform
 
-- Explored automated detection of configuration drift between declared infrastructure and deployed Azure resources.
-- Used Terraform plan and state inspection to identify infrastructure changes.
-- Designed workflows for resource import, configuration reconciliation and controlled remediation.
-- Incorporated validation and security checks before infrastructure changes.
-- Focused on reducing configuration inconsistencies and improving infrastructure governance.
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Terraform-IaC-844FBA?style=flat-square&logo=terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?style=flat-square\&logo=terraform)" />
+&#x20; \<img src="[https://img.shields.io/badge/Pipeline-Azure_DevOps-0078D4?style=flat-square&logo=azuredevops](https://img.shields.io/badge/Pipeline-Azure_DevOps-0078D4?style=flat-square\&logo=azuredevops)" />
+&#x20; \<img src="[https://img.shields.io/badge/Security-DevSecOps-2E8B57?style=flat-square](https://img.shields.io/badge/Security-DevSecOps-2E8B57?style=flat-square)" />
+\</p>
 
-### 4. Three-Tier Application CI/CD Architecture
+**Engineering focus:** Automated, validated and controlled infrastructure delivery.
 
-**Technologies:** Azure DevOps | Docker | Python | PostgreSQL | Linux | CI/CD
+- YAML-based infrastructure pipelines.
+- Terraform `init`, `validate`, `plan` and controlled `apply`.
+- Environment-specific variables and deployment stages.
+- Azure Blob Storage remote backend and state locking.
+- Approval gates for controlled production deployment.
+- Security and quality checks using Checkov, TFLint, Trivy and Gitleaks.
 
-- Worked on application delivery architecture covering frontend, backend and database components.
-- Designed CI/CD workflows for application build, validation, testing and deployment.
-- Explored backend deployment on virtual machines with PostgreSQL database connectivity.
-- Worked with environment configuration, application startup, connectivity troubleshooting and release validation.
-- Studied the integration of application monitoring and telemetry into deployment workflows.
+\<details>
+\<summary>\<b>Pipeline lifecycle\</b>\</summary>
 
-### 5. Distributed Application Observability & OpenTelemetry
+```text
+Developer Commit
+       |
+       v
+   Git Repository
+       |
+       v
+  Pipeline Trigger
+       |
+       v
+ Terraform Init
+       |
+       v
+ Terraform Validate
+       |
+       v
+ Security & Quality Scans
+       |
+       v
+ Terraform Plan
+       |
+       v
+ Approval / Policy Gate
+       |
+       v
+ Terraform Apply
+       |
+       v
+ Post-deployment Validation
+```
 
-**Technologies:** OpenTelemetry | Azure Application Insights | Microservices | Distributed Tracing | KQL
+\</details>
 
-- Explored distributed tracing across microservices using OpenTelemetry instrumentation.
-- Worked with trace context propagation and service dependency visibility.
-- Examined telemetry export to Azure Application Insights.
-- Used traces, dependencies, exceptions and application maps to understand request flows.
-- Explored KQL-based investigation and observability-driven troubleshooting.
+### 03 · Terraform Infrastructure Drift Detection & Governance
 
-### 6. Cloud-Native Container & Kubernetes Engineering
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/IaC-Terraform-844FBA?style=flat-square&logo=terraform](https://img.shields.io/badge/IaC-Terraform-844FBA?style=flat-square\&logo=terraform)" />
+&#x20; \<img src="[https://img.shields.io/badge/Automation-Python-3776AB?style=flat-square&logo=python](https://img.shields.io/badge/Automation-Python-3776AB?style=flat-square\&logo=python)" />
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Azure-0078D4?style=flat-square&logo=microsoftazure](https://img.shields.io/badge/Platform-Azure-0078D4?style=flat-square\&logo=microsoftazure)" />
+\</p>
 
-**Technologies:** Docker | Kubernetes | AKS | Helm | KEDA | Linux | Nginx
+**Engineering focus:** Identifying differences between declared infrastructure and deployed resources.
 
-- Practiced container image management, container lifecycle operations and port mapping.
-- Explored Docker networking, volumes, image layers and container troubleshooting.
-- Worked with Nginx-based container deployment and application content configuration.
-- Focused on Kubernetes workload orchestration, Helm deployments and autoscaling concepts.
-- Exploring production-grade AKS architecture and platform automation.
+- Terraform plan and state inspection for drift identification.
+- Detection of configuration changes outside the IaC workflow.
+- Resource import and configuration reconciliation concepts.
+- Validation and security checks before remediation.
+- Controlled infrastructure change management.
+
+### 04 · Three-Tier Application CI/CD Architecture
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Architecture-Three--Tier-2C5364?style=flat-square](https://img.shields.io/badge/Architecture-Three--Tier-2C5364?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=flat-square&logo=postgresql](https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=flat-square\&logo=postgresql)" />
+&#x20; \<img src="[https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square&logo=docker](https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square\&logo=docker)" />
+\</p>
+
+**Engineering focus:** Application delivery, backend connectivity and deployment workflows.
+
+- Frontend, backend and database architecture.
+- Application build, validation, testing and deployment workflow.
+- Linux-based backend deployment exploration.
+- PostgreSQL connectivity and application startup troubleshooting.
+- Environment configuration and release validation.
+- Monitoring and telemetry integration concepts.
+
+### 05 · Distributed Application Observability
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Observability-OpenTelemetry-F5A800?style=flat-square&logo=opentelemetry](https://img.shields.io/badge/Observability-OpenTelemetry-F5A800?style=flat-square\&logo=opentelemetry)" />
+&#x20; \<img src="[https://img.shields.io/badge/Monitoring-Azure_Application_Insights-0078D4?style=flat-square](https://img.shields.io/badge/Monitoring-Azure_Application_Insights-0078D4?style=flat-square)" />
+\</p>
+
+**Engineering focus:** Understanding application behavior across service boundaries.
+
+- OpenTelemetry instrumentation concepts.
+- Trace context propagation across services.
+- Application Insights telemetry integration.
+- Service dependency and request-flow analysis.
+- Logs, metrics, traces and KQL-based investigation.
+
+### 06 · Docker & Nginx Container Engineering Lab
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />
+\</p>
+
+**Engineering focus:** Container fundamentals and runtime troubleshooting.
+
+- Container lifecycle, images and port mapping.
+- Docker networking and container filesystem operations.
+- Nginx-based container deployment and content configuration.
+- Runtime troubleshooting and HTTP error investigation.
+- Kubernetes and Helm concepts under continued exploration.
 
 ---
 
 ## 🏛️ Architecture & System Design
 
-Areas I actively study, design and explore:
+I am interested in understanding systems end-to-end — from the network layer to application behavior and platform operations.
 
-| Domain | Engineering Concepts |
-|---|---|
-| Cloud Architecture | Landing Zones, Multi-Cloud, Hybrid Cloud |
-| Network Architecture | Hub-and-Spoke, Private Connectivity, DNS, Firewalls |
-| Application Architecture | Three-Tier, Microservices, API Gateway |
-| Distributed Systems | Messaging, Caching, Consistency, Replication |
-| Infrastructure Architecture | Terraform Modules, State, Drift, Policy |
-| Platform Architecture | IDP, Golden
+| Architecture Domain         | Key Concepts                                         |
+| --------------------------- | ---------------------------------------------------- |
+| Cloud Architecture          | Landing Zones, Multi-Cloud, Hybrid Cloud, Governance |
+| Network Architecture        | Hub & Spoke, DNS, Private Connectivity, Firewalls    |
+| Infrastructure Architecture | Terraform Modules, State, Drift, Policy as Code      |
+| Application Architecture    | Three-Tier, Microservices, API Gateway               |
+| Distributed Systems         | Messaging, Caching, Consistency, Replication         |
+| Platform Architecture       | IDP, Golden Paths, Self-Service Infrastructure       |
+| Reliability Engineering     | HA, Fault Tolerance, SLI/SLO, Disaster Recovery      |
+| Security Architecture       | Zero Trust, IAM, DevSecOps, Supply Chain Security    |
+
+### How I think about a production system
+
+```text
+                 USERS / CLIENTS
+                        |
+                        v
+                DNS / EDGE / WAF
+                        |
+                        v
+              LOAD BALANCER / INGRESS
+                        |
+                        v
+               APPLICATION SERVICES
+                  /           \
+                 v             v
+          BACKEND APIs     MICROSERVICES
+                 \             /
+                  v           v
+                 DATABASE / CACHE
+                        |
+                        v
+                OBSERVABILITY LAYER
+             Logs | Metrics | Traces
+                        |
+                        v
+             MONITORING & ALERTING
+
+      SECURITY | IAM | NETWORK | GOVERNANCE
+              Across Every Layer
+```
+
+---
+
+## 📈 GitHub Dashboard
+
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Utkarsh811&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Utkarsh811\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Utkarsh811&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Utkarsh811\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Utkarsh811&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Utkarsh811\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Utkarsh811&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Utkarsh811\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Utkarsh811&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=Utkarsh811\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" />
+\</p>
+
+---
+
+## 🔭 Currently Exploring
+
+I believe in continuous learning and expanding beyond traditional infrastructure engineering.
+
+| Area                 | Exploring                                              |
+| -------------------- | ------------------------------------------------------ |
+| Backend Engineering  | Go, Rust, API and CLI development                      |
+| Platform Engineering | Backstage, Crossplane, Internal Developer Platforms    |
+| Cloud Native         | Kubernetes operators, GitOps, service networking       |
+| Distributed Systems  | Event-driven architecture, Kafka, consistency patterns |
+| AI Engineering       | Agentic AI, MCP, RAG, AI-assisted DevOps               |
+| Observability        | OpenTelemetry, tracing, telemetry pipelines            |
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with engineers, architects and builders working on:
+
+- Cloud & Infrastructure Architecture
+- Platform Engineering & Cloud Native
+- DevSecOps & Cloud Security
+- Backend Engineering & Distributed Systems
+- System Design & Application Architecture
+- AI Engineering & Intelligent Automation
+
+\<p align="center">   \<a href="[https://github.com/Utkarsh811](https://github.com/Utkarsh811)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/itsmeutkarsh/](https://www.linkedin.com/in/itsmeutkarsh/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />   \</a>   \<a href="mailto\:utkarshr.rastogii\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
+
+\<p align="center">   \<b>Build • Automate • Secure • Observe • Scale\</b> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" /> \</p>
